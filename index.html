@@ -1,126 +1,71 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="An independent student-led publication exploring medicine, biology, science and new discoveries.">
-  <title>Curiosity Lab | Science, Medicine & Discovery</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Curiosity Lab is a student-led science and discovery publication exploring medicine, biology, technology, and space.">
+  <title>Curiosity Lab | A Science & Discovery Publication</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <div class="topbar"><span>EXPLORE&nbsp; · &nbsp;DISCOVER&nbsp; · &nbsp;LEARN</span><em>Science today. A brighter tomorrow.</em></div>
   <header class="site-header">
-    <a class="wordmark" href="index.html">CURIOSITY LAB<span>.</span></a>
-    <nav aria-label="Main navigation">
-      <a href="#latest">Latest</a>
-      <a href="#topics">Explore</a>
-      <a href="research-toolkit.html">Research toolkit</a>
+    <a class="brand" href="index.html" aria-label="Curiosity Lab home">
+      <span class="atom" aria-hidden="true">⚛</span>
+      <span><strong>Curiosity Lab</strong><small>A SCIENCE &amp; DISCOVERY PUBLICATION</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a class="active" href="index.html">Home</a>
+      <a href="articles.html">Articles</a>
+      <a href="research.html">Research</a>
       <a href="about.html">About</a>
     </nav>
   </header>
 
   <main>
     <section class="hero">
-      <p class="eyebrow">SCIENCE · MEDICINE · DISCOVERY</p>
-      <h1>Curiosity starts<br>with a question.</h1>
-      <p class="hero-copy">A student-created space for exploring discoveries in medicine, biology, and the world around us — one question at a time.</p>
-      <a class="text-link" href="#latest">Explore the latest stories <span aria-hidden="true">→</span></a>
-      <div class="hero-note">
-        <span class="note-dot"></span>
-        Independent student science publication
+      <div class="hero-copy">
+        <span class="eyebrow">WELCOME TO CURIOSITY LAB</span>
+        <h1>Big questions.<br><i>New discoveries.</i></h1>
+        <p>Exploring the science shaping our world — from the human body to the farthest reaches of space.</p>
+        <a class="button" href="articles.html">Explore the articles <span>→</span></a>
+      </div>
+      <div class="hero-art" role="img" aria-label="Abstract blue scientific illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="orb"></div><div class="spark spark-one">✦</div><div class="spark spark-two">✧</div>
+        <div class="art-caption">THE WORLD IS FULL OF QUESTIONS</div>
       </div>
     </section>
 
-    <section class="featured section-wrap" id="latest">
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow">START HERE</p>
-          <h2>Featured story</h2>
-        </div>
-        <span class="small-label">YOUR NEXT ARTICLE</span>
-      </div>
-      <article class="feature-card">
-        <div class="feature-art">
-          <span class="art-label">FEATURED</span>
-          <div class="orbit orbit-one"></div>
-          <div class="orbit orbit-two"></div>
-          <div class="orbit-core">?</div>
-        </div>
-        <div class="feature-content">
-          <p class="category-label">MEDICAL DISCOVERIES</p>
-          <h3>[Add the title of your featured article]</h3>
-          <p class="placeholder-copy">Write 1–2 sentences introducing the discovery. What question does your article answer, and why might readers find it interesting?</p>
-          <p class="meta">[DATE] &nbsp;·&nbsp; [READING TIME]</p>
-          <a class="text-link" href="article-template.html">Open article template <span aria-hidden="true">→</span></a>
-          <p class="tiny-note">Replace this sample card with your first published article when it's ready.</p>
-        </div>
-      </article>
-    </section>
-
-    <section class="section-wrap topics" id="topics">
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow">EXPLORE BY SUBJECT</p>
-          <h2>What are you curious about?</h2>
-        </div>
-        <p class="section-intro">Choose a topic and follow the questions that interest you.</p>
-      </div>
-      <div class="topic-grid">
-        <a class="topic-card" href="category-medical.html">
-          <span class="topic-number">01</span><span class="topic-symbol">✳</span>
-          <h3>Medical discoveries</h3>
-          <p>Research, treatments, health technology, and the future of medicine.</p>
-          <span class="card-arrow">Explore topic ↗</span>
-        </a>
-        <a class="topic-card" href="category-biology.html">
-          <span class="topic-number">02</span><span class="topic-symbol">⌁</span>
-          <h3>Biology & the human body</h3>
-          <p>The brain, cells, genetics, the immune system, and how life works.</p>
-          <span class="card-arrow">Explore topic ↗</span>
-        </a>
-        <a class="topic-card" href="category-innovation.html">
-          <span class="topic-number">03</span><span class="topic-symbol">✧</span>
-          <h3>Science & innovation</h3>
-          <p>Space, inventions, technology, the environment, and new ideas.</p>
-          <span class="card-arrow">Explore topic ↗</span>
-        </a>
-        <a class="topic-card" href="research-spotlight.html">
-          <span class="topic-number">04</span><span class="topic-symbol">◎</span>
-          <h3>Research spotlight</h3>
-          <p>Meet researchers and learn what their work is helping us understand.</p>
-          <span class="card-arrow">Explore topic ↗</span>
-        </a>
+    <section class="section">
+      <div class="section-heading"><span></span><h2>TOP STORIES</h2><span></span></div>
+      <div class="story-grid">
+        <article class="story-card">
+          <div class="story-image image-space"><span>SPACE &amp; PHYSICS</span></div>
+          <div class="story-content"><p class="category">THE UNIVERSE</p><h3>What Can Black Holes Teach Us About the Universe?</h3><p>A starting point for exploring some of the biggest questions in astrophysics.</p><a href="articles.html">Read the article →</a></div>
+        </article>
+        <article class="story-card">
+          <div class="story-image image-biology"><span>BIOLOGY</span></div>
+          <div class="story-content"><p class="category">THE HUMAN BODY</p><h3>How Do Cells Communicate?</h3><p>A closer look at the tiny messages that help the body work together.</p><a href="articles.html">Read the article →</a></div>
+        </article>
+        <article class="story-card">
+          <div class="story-image image-lab"><span>MEDICINE &amp; INNOVATION</span></div>
+          <div class="story-content"><p class="category">FUTURE OF MEDICINE</p><h3>How Is Technology Changing Medical Research?</h3><p>Discover how new tools are helping researchers investigate complex questions.</p><a href="articles.html">Read the article →</a></div>
+        </article>
       </div>
     </section>
 
-    <section class="latest-list section-wrap">
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow">NEW & NOTEWORTHY</p>
-          <h2>Latest articles</h2>
-        </div>
-        <span class="small-label">UPDATED AS YOU PUBLISH</span>
-      </div>
-      <div class="empty-state">
-        <span class="empty-icon">＋</span>
-        <h3>Your first article goes here.</h3>
-        <p>When you finish an article, add its title, short description, category, and link here. You can duplicate the article template for each new story.</p>
-        <a class="button button-outline" href="article-template.html">View article template</a>
-      </div>
+    <section class="feature-strip">
+      <div><p class="eyebrow">A PLACE FOR QUESTIONS</p><h2>Stay curious.</h2><p>Science moves forward when people keep asking questions. Follow each story, check the sources, and explore what researchers are learning.</p></div>
+      <a class="button button-light" href="research.html">Explore the research →</a>
     </section>
-
-    <section class="question-band">
-      <p class="eyebrow">A QUESTION WORTH EXPLORING</p>
-      <h2>Good science begins<br>with curiosity.</h2>
-      <p>Have a topic you'd like to see explained? Share a general topic idea — please don't include private or personal information.</p>
-      <a class="button button-light" href="feedback.html">Suggest a topic</a>
-    </section>
+    <p class="disclaimer">Curiosity Lab is an educational publication, not a source of personal medical advice.</p>
   </main>
-
-  <footer class="site-footer">
-    <a class="wordmark" href="index.html">THE DISCOVERY EDIT<span>.</span></a>
-    <p>Curious minds. Clear explanations. Reliable sources.</p>
-    <div class="footer-links"><a href="about.html">About</a><a href="sources.html">Sources</a><a href="feedback.html">Feedback</a></div>
-    <p class="copyright">An independent student-created educational project. Not medical advice.</p>
-  </footer>
+  <footer><a class="footer-brand" href="index.html">Curiosity Lab</a><span>Explore thoughtfully. Keep asking questions.</span><a href="sources.html">Sources &amp; research standards</a></footer>
+  <script src="script.js"></script>
 </body>
 </html>
